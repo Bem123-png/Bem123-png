@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I,m Belema Jonathan.
 
-<!--
-**Bem123-png/Bem123-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me.
+I am a cybersecurity student at NIIT Port Harcourt, passionate about offensie and defensie cybersecurity.
+I enjoy building practical cybersecurity project that demonstrate Real-world skills in:
+- Penetration Testing
+- Log Analysis
+- Malware Analysis 
+- OSINT
+- Threat Hunting
+- Social engineering
+- vulnerability assessment
+- Governance risk and compliance
 
-Here are some ideas to get you started:
+## PROJECTS
+| Project | Description | Respository |
+|---------|-------------|-------------|
+| OSINT Investigation | Conducted as OSINT investigation on a target organization | Coming soon |
+| Log Analysis | Analyzed IIS and Windows Event logs to identify attacks | Coming soon |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+### Operating System
+
+- windows
+- linux
+
+### Networking
+- TCP/IP
+- DNS
+- HTTP
+- FTP
+- SSH
+
+### Cybersecurity Tools
+- Nmap
+- wireshark
+- Burp suite
+- Splunk
+- Metaploit
+- Git
+- GitHub
+
+## Certifications
+- ISC2 CC
+- CompTIA Security+ (In Progress)
+
+##Education
+Cybersecurity Program
+
